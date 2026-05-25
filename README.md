@@ -1,6 +1,10 @@
 #  Instagram Clone — REST CRUD App
  
-<video controls src="video1_.mp4" title="Title"></video>
+
+
+https://github.com/user-attachments/assets/4128c520-a643-4d61-a643-2eea76e3aa6f
+
+
 
 A simple Instagram-inspired post-sharing web app built with **Node.js**, **Express**, and **EJS** — demonstrating full CRUD operations using RESTful API conventions.
  
