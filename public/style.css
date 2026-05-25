@@ -1,0 +1,39 @@
+h1{
+    color: red;
+}
+.discription{
+    font-weight: 800;
+}
+.post{
+    height: 400px;
+    width: 300px;
+    background-color: aquamarine;
+    border: 1px solid black;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 12px;
+    border-radius: 6px;
+}
+
+.middle{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.id{
+    font-weight: 100;
+}
+
+.username{
+    font-weight: bolder;
+}
+
+.box{
+    height: 90%;
+    width: 250px;
+    border: 1px solid black;
+}

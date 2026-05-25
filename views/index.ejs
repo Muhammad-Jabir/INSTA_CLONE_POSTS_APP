@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home-Page</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <h1>Instrgrame</h1>
+    <p class="discription">Instagram is a popular photo and video-sharing social networking service owned by Meta Platforms, designed for sharing media with followers or the public.</p>
+    <div class="middle">  
+        <% for(poste of posts){ %>   
+             <div class="post">    
+            <h3 class="id"> <%= poste.id %></h3>
+            <h3 class="username">@<%= poste.username %></h3>
+            <h3 class="content"><%= poste.content %></h3>
+            <div class="box"></div>
+            <a href="http://localhost:8080/posts/<%= poste.id %>">See in details</a>
+            <a href="http://localhost:8080/posts/<%= poste.id %>/edit">Edit</a>
+            <form action="/posts/<%= poste.id %>?_method=DELETE" method="post">
+                <button>DELETE</button>
+            </form>
+               </div>
+             <% } %>
+    </div>
+    <button><a href="http://localhost:8080/posts/new">Create-New-Post</a></button>
+</body>
+</html>
